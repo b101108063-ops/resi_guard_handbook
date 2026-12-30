@@ -153,7 +153,7 @@ class Ch33_1ICHTile extends StatelessWidget {
           const Divider(height: 24),
           _buildSectionTitle("顱內壓控制 (ICP Control)"),
           const Text(
-            "目標：ICP < 20 mmHg, CPP > 70 mmHg",
+            "目標：ICP < 20-22 mmHg, CPP 60-70 mmHg (BTF 2016；勿強拉 CPP > 70)",
             style: TextStyle(
               fontWeight: FontWeight.bold,
               color: Colors.redAccent,

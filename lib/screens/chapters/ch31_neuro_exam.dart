@@ -381,7 +381,7 @@ class Ch31NeuroExamTile extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          _buildSectionTitle("小腦功能障礙口诀：HANDS tremor"),
+          _buildSectionTitle("小腦功能障礙口訣：HANDS tremor"),
           const Text(
             "病灶通常位於同側",
             style: TextStyle(color: Colors.grey, fontSize: 12),
