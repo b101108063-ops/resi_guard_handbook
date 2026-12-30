@@ -76,7 +76,7 @@ class Ch35_1CerebralAbscessTile extends StatelessWidget {
             "• 鼻竇炎/中耳炎：易致額葉/顳葉/小腦膿瘍。\n• 術後/外傷：有 CSF 漏或異物殘留時風險高。",
           ),
           const Text(
-            "💡 致病菌：鏈球菌 (Streptococcus) 最常見，但 10-60% 為多菌株。免疫低下者常為黴菌 (Toxoplasma, Aspergillus)。",
+            "💡 致病菌：鏈球菌 (Streptococcus) 最常見，但 10-60% 為多菌株。免疫低下者常為寄生蟲 (Toxoplasma) 或黴菌 (Aspergillus)。",
             style: TextStyle(fontSize: 13, color: Colors.blueGrey),
           ),
 
